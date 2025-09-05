@@ -157,7 +157,7 @@ config = {"configurable": {"thread_id": "user123"}}
 
 # Ask a question
 result = graph.invoke(
-    {"messages": [HumanMessage(content="آیا شرکت آبفا چه خدماتی ارائه می‌دهد؟")]},
+    {"messages": [HumanMessage(content="شرکت شما چه خدماتی ارائه می‌دهد؟")]},
     config=config
 )
 
